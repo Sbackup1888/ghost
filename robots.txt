@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sbackup1888.github.io/ghost/sitemap.xml
